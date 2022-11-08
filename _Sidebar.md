@@ -1,0 +1,2 @@
+## 그라운드룰
+- [미팅방식](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%83%9D%ED%99%9C-%EB%B0%A9%EC%8B%9D#%EC%98%A8%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%8C%80-%EB%AF%B8%ED%8C%85-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EB%B0%A9%EC%8B%9D)
