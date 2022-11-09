@@ -3,7 +3,7 @@
 - 프로젝트 가이드라인 서로 읽어보고 이해하기
 - 팀 이름 정하기
 - 프로젝트 아이디어 선정 회의 진행
-    - [프로젝트 아이디어 선정 회의](https://www.notion.so/543dbc1de8ea4f5286457d55ed40cded)
+    - [프로젝트 아이디어 선정 회의](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%92%AB-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%84%A0%EC%A0%95-%ED%9A%8C%EC%9D%98)
 
 # 오늘 수행할 것
 
