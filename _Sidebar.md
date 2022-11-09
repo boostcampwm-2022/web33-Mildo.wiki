@@ -14,12 +14,14 @@
 - [자바스크립트](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8)
 
 ## ⏰ 데일리 스크럼
-- [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8)
 <details>
 <summary>1주차</summary>
-<div markdown="1">       
-  {토글리스트의 content}
-</div>
+
+  - [Day1](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8-Day1)
+
+  - [Day2](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8-Day2)
+
+  - [Day3](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8-Day3)
 </details>
 
 ## 🍕 회의록
