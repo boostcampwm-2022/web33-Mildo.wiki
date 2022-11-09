@@ -9,3 +9,7 @@
 ## 📋 컨벤션
 - [⭐️ 코드컨벤션 ⭐️](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%E2%AD%90%EF%B8%8F-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-%E2%AD%90%EF%B8%8F)
 - [✅ 커밋컨벤션 ✅](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%E2%9C%85--%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%E2%9C%85)
+
+## 🧐 학습정리
+
+## ⏰ 데일리 스크럼
