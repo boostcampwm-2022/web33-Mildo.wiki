@@ -17,6 +17,7 @@
 - [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8)
 
 ## 🍕 회의록
+- [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_1%EC%A3%BC%EC%B0%A8#day1)
 
 ## 🏃‍♂️ 스프린트 계획 회의록 
 
