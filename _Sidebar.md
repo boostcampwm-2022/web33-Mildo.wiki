@@ -11,5 +11,6 @@
 - [✅ 커밋컨벤션 ✅](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%E2%9C%85--%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%E2%9C%85)
 
 ## 🧐 학습정리
+- [자바스크립트](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8)
 
 ## ⏰ 데일리 스크럼
