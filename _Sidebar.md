@@ -1,5 +1,5 @@
 ## 소개
-- 팀소개(https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A8%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- [👨‍👨‍👧‍👦 팀소개](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A8%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - 프로젝트소개
 
 ## 🏝️ 공식 문서
