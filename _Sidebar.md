@@ -19,7 +19,7 @@
 
 
 ## 🍕 회의록
-- [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_1%EC%A3%BC%EC%B0%A8#day1)
+- [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_2%EC%A3%BC%EC%B0%A8)
 
 ## 🌈 회고록
