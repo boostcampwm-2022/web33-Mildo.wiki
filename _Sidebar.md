@@ -29,4 +29,4 @@
 - [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98_1%EC%A3%BC%EC%B0%A8)
 
 ## 마스터 클래스 / 특강 기록
-- [11월 15일 수료생 MeetUP]() 
+- [11월 15일 수료생 MeetUP](https://github.com/boostcampwm-2022/web33-Mildo/wiki/11%EC%9B%94-15%EC%9D%BC-(%EC%88%98%EB%A3%8C%EC%83%9D-MeetUp,-%ED%99%94) 
