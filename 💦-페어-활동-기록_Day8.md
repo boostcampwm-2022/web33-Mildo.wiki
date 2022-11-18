@@ -29,9 +29,9 @@
     - DOM에 네이버 지도 그려주기
 - [ ]  컴포넌트 렌더링 확인
 - 참고 자료
-    - [[바닐라 JS에서 사용법](https://stickode.tistory.com/501)](https://stickode.tistory.com/501)
-    - [[리액트에서 사용법](https://devkkiri.com/post/57e5af51-374f-4799-a9cb-2bfef2466d7e)](https://devkkiri.com/post/57e5af51-374f-4799-a9cb-2bfef2466d7e)
-    - [[네이버 maps api 공식 문서](https://www.ncloud.com/product/applicationService/maps)](https://www.ncloud.com/product/applicationService/maps)
+    - [바닐라 JS에서 사용법](https://stickode.tistory.com/501)
+    - [리액트에서 사용법](https://devkkiri.com/post/57e5af51-374f-4799-a9cb-2bfef2466d7e)
+    - [네이버 maps api 공식 문서](https://www.ncloud.com/product/applicationService/maps)
 
 ## 1.4. 의사결정
 
