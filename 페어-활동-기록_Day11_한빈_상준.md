@@ -206,8 +206,8 @@
     - `https://naveropenapi.apigw.ntruss.com/map-reversegeocode/v2/gc?coords=${geolocation.latitude},${geolocation.longitude}&sourcecrs=epsg:4326&orders=roadaddr&output=json`
 - console에서 사용자의 거주 지역을 영어로 받아온 것을 확인
     
-    ![오산시.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/70d40b6b-b2dc-4db3-b147-4769802b5de5/%EC%98%A4%EC%82%B0%EC%8B%9C.png)
-    
+![오산시](https://user-images.githubusercontent.com/85938399/203071189-6da12135-6322-446a-b56e-34632ba2378c.png)
+
 
 # 🚧 Trouble Shooting
 
