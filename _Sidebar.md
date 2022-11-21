@@ -36,3 +36,4 @@
 - [11월 14일 마스터 클래스, 조은](https://github.com/boostcampwm-2022/web33-Mildo/wiki/11%EC%9B%94-14%EC%9D%BC-(%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%81%B4%EB%9E%98%EC%8A%A4,-%EC%A1%B0%EC%9D%80))
 - [11월 15일 수료생 MeetUP](https://github.com/boostcampwm-2022/web33-Mildo/wiki/11%EC%9B%94-15%EC%9D%BC-(%EC%88%98%EB%A3%8C%EC%83%9D-MeetUp,-%ED%99%94)) 
 - [11월 16일 기업네트워킹, 마스터 클래스](https://github.com/boostcampwm-2022/web33-Mildo/wiki/11%EC%9B%94-16%EC%9D%BC-(%EA%B8%B0%EC%97%85-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%82%B9,-%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%81%B4%EB%9E%98%EC%8A%A4))
+- [11월 18일 마스터 클래스(송요창, 조은)](https://github.com/boostcampwm-2022/web33-Mildo/wiki/11%EC%9B%94-18%EC%9D%BC-(%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%81%B4%EB%9E%98%EC%8A%A4,-%EA%B8%88))
