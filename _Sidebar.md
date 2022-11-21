@@ -29,7 +29,7 @@
 - [2주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-2%EC%A3%BC%EC%B0%A8)
 
 ## 🏃‍♂️ 스프린트 계획 회의록
-- [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98_1%EC%A3%BC%EC%B0%A8)
+- [2주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98_2%EC%A3%BC%EC%B0%A8)
 
 ## 마스터 클래스 / 특강 기록
 - [11월 14일 마스터 클래스, 조은](https://github.com/boostcampwm-2022/web33-Mildo/wiki/11%EC%9B%94-14%EC%9D%BC-(%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%81%B4%EB%9E%98%EC%8A%A4,-%EC%A1%B0%EC%9D%80))
