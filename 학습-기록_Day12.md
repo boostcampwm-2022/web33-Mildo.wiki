@@ -1,11 +1,3 @@
-# 🚩 구현 목표
-
-# 🍀 세부 목표
-
-# 🖥️ 구현 내용
-
-# 📖 학습 내용
-
 # 🩺 의사결정
 
 ## 50개의 데이터를 불러오는 방식
@@ -64,10 +56,6 @@
 - `git filter` 로 많은 커밋 내용이 변경되었기 때문에 merge가 되지 않음
 - `--allow-unrelated-histories` 옵션으로 커밋 기록과 상관없이 merge
     - `git merge origin feature/mongodb-schema --allow-unrelated-histories`
-
-# ❓ 궁금한 점
-
-# 🎸 기타
 
 ## 내일 할 일
 
