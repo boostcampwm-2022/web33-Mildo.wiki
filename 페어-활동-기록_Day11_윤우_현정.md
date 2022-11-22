@@ -24,22 +24,23 @@
 
 ## 장소 10곳 동기처리
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4f0992ad-d7ae-4347-a281-071b1137d482/Untitled.png)
+![image](https://user-images.githubusercontent.com/79002373/203293666-564b0715-4a2f-4159-9590-42c4537d1af3.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/25ea6152-631a-4d30-8452-c9943b1312ac/Untitled.png)
+![image](https://user-images.githubusercontent.com/79002373/203293583-90e17c37-eb72-4bc1-b393-e6dbaecaa297.png)
+
 
 - 1차 시도 : 26.73초
 - 2차 시도 : 25.57초
 
 ## 장소 10곳 비동기처리
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0edf9ed-0989-4978-ae61-b61b21026ce3/Untitled.png)
+![image](https://user-images.githubusercontent.com/79002373/203293758-b9df6a20-39f3-4e6e-a4d6-222a9e126b7e.png)
 
 - 50곳 시도 : 15.02초
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2d51df39-b1ee-4a54-8324-c5079b4a2e6a/Untitled.png)
+![image](https://user-images.githubusercontent.com/79002373/203293833-04646bf9-ddfa-4423-a50d-ced19e893f8a.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c66b49c3-da51-41be-be68-4cd03ab2caa3/Untitled.png)
+![image](https://user-images.githubusercontent.com/79002373/203293890-008f7be1-e730-4929-9953-11c025b94192.png)
 
 - 10곳 1차 시도 : 6.04초
 - 10곳 2차 시도 : 5.70초
@@ -187,7 +188,7 @@ DataSchema.insertMany(dataArray)
     - 서울 실시간 도시 데이터 API에서 데이터를 받아오는 로직과 json으로 변환하는 로직을 각각의 Promise.all로 처리한 후 데이터 가공은 따로 `map` 을 사용하여 처리
     - 10장소씩은 성공하는 듯 보였지만 이전과 차이 없이 데이터를 가져오지 못하고 있다. 서울시 공공데이터 API에서 오류가 발생하여 다시 동기 처리로 바꾸어야 했다.
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/466b5e6d-7a35-4e76-95cf-c05620ea3f15/Untitled.png)
+        ![image](https://user-images.githubusercontent.com/79002373/203294003-b1e393fd-e5dd-47e8-b697-7c2dfe8a6779.png)
         
 
 # ❓ 궁금한 점
