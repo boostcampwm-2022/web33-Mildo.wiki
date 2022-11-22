@@ -52,9 +52,9 @@
 - 네이버 지도 API 렌더 옵션으로 maxBounds, minZoom 값을 넣어주면 됨
     - maxBounds는 남서쪽 위경도, 북동쪽 위경도를 인수로 받음
         - 위키백과의 서울 위경도를 Mildo에 맞게 수정하여 사용
-        - [[https://ko.wikipedia.org/wiki/틀:위치_지도_대한민국_서울](https://ko.wikipedia.org/wiki/%ED%8B%80:%EC%9C%84%EC%B9%98_%EC%A7%80%EB%8F%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8)](https://ko.wikipedia.org/wiki/%ED%8B%80:%EC%9C%84%EC%B9%98_%EC%A7%80%EB%8F%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8)
+        - [참고 사이트](https://ko.wikipedia.org/wiki/%ED%8B%80:%EC%9C%84%EC%B9%98_%EC%A7%80%EB%8F%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8)
     - zoom의 경우 maxZoom은 설정하지 않아도 되는데 minZoom은 지도 반경 제한이 자연스럽게 구현 됨
-    - 참고 사이트 : [https://navermaps.github.io/maps.js.ncp/docs/naver.maps.LatLngBounds.html](https://navermaps.github.io/maps.js.ncp/docs/naver.maps.LatLngBounds.html)
+    - [참고 사이트](https://navermaps.github.io/maps.js.ncp/docs/naver.maps.LatLngBounds.html)
 
 ## 로딩 화면 보여주기(#14)
 
@@ -111,7 +111,7 @@
         ```
         
     - 기타 : Client의 요청 헤더에  ‘Access-Control-Allow-origin’ 설정하는 방법도 있는데 우리 코드에서는 효과가 없었음
-    - 참고 사이트 : [[https://inpa.tistory.com/entry/WEB-📚-CORS-💯-정리-해결-방법-👏](https://inpa.tistory.com/entry/WEB-%F0%9F%93%9A-CORS-%F0%9F%92%AF-%EC%A0%95%EB%A6%AC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%F0%9F%91%8F)](https://inpa.tistory.com/entry/WEB-%F0%9F%93%9A-CORS-%F0%9F%92%AF-%EC%A0%95%EB%A6%AC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%F0%9F%91%8F)무
+    - [참고 사이트](https://inpa.tistory.com/entry/WEB-%F0%9F%93%9A-CORS-%F0%9F%92%AF-%EC%A0%95%EB%A6%AC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%F0%9F%91%8F)
 - 문제2 : 위도/경도를 기반으로 주소를 찾지 못하는 ‘undefined’ 오류
     - 원인 : 네이버 지도 API 요청 URL의 쿼리 문제였음
     - 해결법 : URL의 orders 쿼리를 roadaddr에서 legalcode로 변경하였는데, 전자는 도로명 주소로 받아오는 건데 서울 이외 지역에서는 안먹히고, 후자는 그냥 주소인데 전국에서 사용이 가능했음
