@@ -10,7 +10,7 @@
 
 ## 🧐 학습정리
 - [자바스크립트 & 타입스크립트](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8&%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8)
-- [웹 성능 & 최적화](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%9B%B9-%EC%84%B1%EB%8A%A5-&-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [웹 관련 지식](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%9B%B9-%EA%B4%80%EB%A0%A8-%EC%A7%80%EC%8B%9D)
 - [리액트](https://github.com/boostcampwm-2022/web33-Mildo/wiki/React)
 - [Git / Github](https://github.com/boostcampwm-2022/web33-Mildo/wiki/Git-&-GitHub)
 
