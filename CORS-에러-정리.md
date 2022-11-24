@@ -8,7 +8,7 @@
 <li>HTTP 프로토콜에서 80번 포트는 생략 가능하다.</li>
 <li>HTTPS 프로토콜에서 443번 포트는 생략 가능하다.</li>
 </ul>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d8e8f0ab-8eeb-47c5-9daa-2ebaa743f5ee/url.png" alt="url.png"></p>
+<p><img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d8e8f0ab-8eeb-47c5-9daa-2ebaa743f5ee/url.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T121119Z&X-Amz-Expires=86400&X-Amz-Signature=ef2b46477bbbc157a6bedd52e2f0b0f501279b59d54aabc272813d7e51104052&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22url.png%22&x-id=GetObject" alt="url.png"></p>
 </li>
 <li>
 <p>출처(Origin)란 URL의 구조에서 프로토콜, 호스트, 포트를 합친 것을 말한다.</p>
@@ -46,7 +46,7 @@ http://www.example.com:80/dir/other.html | 상황에 따라 | 포트 명시적. 
 <li>CORS는 크게 두 가지 방법이 존재한다.</li>
 </ul>
 <h3>3.1. 단순 요청 방법(Simple request)</h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/19058bac-80ae-4a6b-be94-0205833aac2f/cors_simle_request.png" alt="cors_simle_request.png"></p>
+<p><img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/19058bac-80ae-4a6b-be94-0205833aac2f/cors_simle_request.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T121137Z&X-Amz-Expires=86400&X-Amz-Signature=d1f0eaf580363f682fc0e184bd6a59da0e8a59b986a15157e69c27b6830facf1&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22cors_simle_request.png%22&x-id=GetObject" alt="cors_simle_request.png"></p>
 <ul>
 <li>서버에게 바로 요청을 보내는 방법으로, 브라우저는 서버에 API를 요청하고 서버는 <code>Access-Control-Allow-Origin</code>헤더를 포함한 응답을 브라우저에 보낸다.</li>
 <li>브라우저는 이 헤더를 확인해서 CORS 동작을 수행할지 판단한다.</li>
@@ -67,7 +67,7 @@ http://www.example.com:80/dir/other.html | 상황에 따라 | 포트 명시적. 
 </li>
 </ul>
 <h3>3.2. 예비 요청 방법(Preflight request)</h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8963bf5e-238c-40bd-b59e-7a3a79e8222d/cors_preflight_request.png" alt="cors_preflight_request.png"></p>
+<p><img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8963bf5e-238c-40bd-b59e-7a3a79e8222d/cors_preflight_request.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T121159Z&X-Amz-Expires=86400&X-Amz-Signature=fe6d307a70e430faf985ed53af1ab24302e5375cda8c04b9a47d85d4ec22ddbf&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22cors_preflight_request.png%22&x-id=GetObject" alt="cors_preflight_request.png"></p>
 <ul>
 <li>서버에 예비 요청을 보내서 안전한 서버인지 판단한 후 실제 요청을 보내는 방법이다.
 <ul>
@@ -135,7 +135,7 @@ router.get('/cors', (req, res, next) =&gt; {
 </li>
 <li>
 <p>프록시 서버(Proxy server)</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/97cd4ff7-dc14-4f5d-ae6d-2c67f8fe6a50/350px-Open_proxy_h2g2bob.svg.png" alt="350px-Open_proxy_h2g2bob.svg.png"></p>
+<p><img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/97cd4ff7-dc14-4f5d-ae6d-2c67f8fe6a50/350px-Open_proxy_h2g2bob.svg.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T121218Z&X-Amz-Expires=86400&X-Amz-Signature=a088dbdb7a797ed755b9422203b8e7963848850a75f5f1901a66374d2119a851&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22350px-Open_proxy_h2g2bob.svg.png%22&x-id=GetObject" alt="350px-Open_proxy_h2g2bob.svg.png"></p>
 <ul>
 <li>클라이언트가 자신을 통해서 다른 네트워크 서비스에 간접적으로 접속할 수 있게 해 주는 컴퓨터 시스템이나 응용 프로그램을 가리킨다.</li>
 <li>서버와 클라이언트 사이에 중계기로서 대리로 통신을 수행하는 것을 프록시, 그 중계 기능을 하는 것을 프록시 서버라고 부른다.</li>
@@ -211,14 +211,14 @@ app.use(cors({ origin: process.env.CLIENT_URL, credentials: true }));
 </li>
 <li>
 <p>그러나 최초 에러 메시지는 <code>No ‘Access-Control-Allow-Origin’ header is present…</code>였는데 너무 많이 잡다한 코드를 넣었다.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/49787601-a3c9-42e0-85e6-d69edf4e4c01/%EC%98%A4%EB%A6%AC%EC%A7%84.png" alt="오리진.PNG"></p>
+<p><img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/49787601-a3c9-42e0-85e6-d69edf4e4c01/%EC%98%A4%EB%A6%AC%EC%A7%84.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T121300Z&X-Amz-Expires=86400&X-Amz-Signature=da2c545bc9a78a0b685626db08e98250281e1fcdad6995e55164fea24b3d90e8&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%2598%25A4%25EB%25A6%25AC%25EC%25A7%2584.PNG.png%22&x-id=GetObject" alt="오리진.PNG"></p>
 <ul>
 <li>지금도 확인해보니 서버의 응답 헤더에 <code>Access-Control-Allow-origin</code>만 넣어주면 되는데 COSR 에러를 제대로 이해하지 못하니 이것 저것 건드리니까 더 헤맨 것으로 보인다.</li>
 </ul>
 </li>
 <li>
 <p>axios에서 withCredentials를 사용하면 서버 응답 헤더에 <code>Access-Control-Allow-Headers</code>를 넣어주어야 하는데 개념 자체를 잘 모르니까 아래 에러도 떴었다.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e8631f6f-b4ec-4de2-94a7-b4f2ef02723a/%ED%81%AC%EB%A0%88%EB%8D%B4%EC%85%9C.png" alt="크레덴셜.PNG"></p>
+<p><img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e8631f6f-b4ec-4de2-94a7-b4f2ef02723a/%ED%81%AC%EB%A0%88%EB%8D%B4%EC%85%9C.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T121314Z&X-Amz-Expires=86400&X-Amz-Signature=2a09c1ef268a4204a4168a905e32337c47fe9e6c85a3d8e49e49a97df5430e6c&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25ED%2581%25AC%25EB%25A0%2588%25EB%258D%25B4%25EC%2585%259C.PNG.png%22&x-id=GetObject" alt="크레덴셜.PNG"></p>
 <ul>
 <li>cors 미들웨어의 옵션으로 credential을 추가하니까 해결됐는데 이게 위 방법이랑 똑같은 것이다.</li>
 </ul>
