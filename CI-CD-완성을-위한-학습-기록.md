@@ -56,9 +56,9 @@ target: '/usr/share/nginx/html'
 ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/886226f8-7f2d-4a97-a21a-124bf431a245/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221124T120214Z&X-Amz-Expires=86400&X-Amz-Signature=4ef47d15daa5546916ebc048a7d7115aebf3774245bdb37189f533221957b8d5&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Untitled.png%22&x-id=GetObject)
 
 - 프로젝트마다 설치된 라이브러리들이 경고를 다르게 감지하여 생기는 오류
-    - [[참고 사이트](https://dev.to/kapi1/solved-treating-warnings-as-errors-because-of-process-env-ci-true-bk5)](https://dev.to/kapi1/solved-treating-warnings-as-errors-because-of-process-env-ci-true-bk5)
+    - [참고 사이트](https://dev.to/kapi1/solved-treating-warnings-as-errors-because-of-process-env-ci-true-bk5)
 - 해결법 : `env`에서 `CI` 속성을 `false` 로 설정
-    - [[참고 사이트](https://github.com/orgs/community/discussions/25228)](https://github.com/orgs/community/discussions/25228)
+    - [참고 사이트](https://github.com/orgs/community/discussions/25228)
 
 ## ‘node’ : No such file or directory 에러
 
@@ -85,7 +85,7 @@ err: /usr/bin/env: ‘node’: No such file or directory
     - 기타
     - runner 환경에서 nvm 명령어 사용 안되는 것은 해결을 못함
         - `err: bash: nvm: command not found`
-    - [[ubuntu에서 nvm 설치 방법](https://calvinjmkim.tistory.com/22)](https://calvinjmkim.tistory.com/22)
+    - [ubuntu에서 nvm 설치 방법](https://calvinjmkim.tistory.com/22)
 
 ## pm2 배포 지속적인 에러
 
@@ -161,10 +161,8 @@ err: /usr/bin/env: ‘node’: No such file or directory
     - URL을 수동으로 바꿔줘야 해서 너무 불편함
 - (선택) 웹팩을 적용해보자
 
-# 🧋 참고 자료
+# 👁️‍🗨️ 참고 자료
 
-- 카카오뱅크에서 사용한 github actions cache 설정 방법
-    - [https://fe-developers.kakaoent.com/2022/220106-github-actions/](https://fe-developers.kakaoent.com/2022/220106-github-actions/)
-- github actions 공식 문서
-    - [https://docs.github.com/en/actions/examples/using-concurrency-expressions-and-a-test-matrix](https://docs.github.com/en/actions/examples/using-concurrency-expressions-and-a-test-matrix)
-- [https://www.daleseo.com/github-actions-basics/](https://www.daleseo.com/github-actions-basics/)
+- [카카오뱅크에서 사용한 github actions cache 설정 방법](https://fe-developers.kakaoent.com/2022/220106-github-actions/)
+- [github actions 공식 문서](https://docs.github.com/en/actions/examples/using-concurrency-expressions-and-a-test-matrix)
+- [기타 사이트](https://www.daleseo.com/github-actions-basics/)
