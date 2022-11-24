@@ -231,8 +231,11 @@ app.use(cors({ origin: process.env.CLIENT_URL, credentials: true }));
 <li>credential은 무조건 지우고 위 두 방법 중 하나만 살려두자!</li>
 <li>해결 방법만 급급하게 찾으려고 하지 말고 개념을 좀 잘 이해하자~</li>
 </ul>
-<p><a href="https://beomy.github.io/tech/browser/cors/">[Browser] CORS란?</a></p>
-<p><a href="https://ko.wikipedia.org/wiki/">위키백과, 우리 모두의 백과사전</a></p>
+<h3>5.4. 출처</h3>
+<ul>
+<li><a href="https://beomy.github.io/tech/browser/cors/">[Browser] CORS란?</a></li>
+<li><a href="https://ko.wikipedia.org/wiki/">위키백과, 우리 모두의 백과사전</a></li>
+</ul>
 <!--EndFragment-->
 </body>
 </html>
