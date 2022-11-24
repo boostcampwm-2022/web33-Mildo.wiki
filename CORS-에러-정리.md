@@ -15,21 +15,7 @@
 <ul>
 <li>
 <p>같은 출처의 예시는 아래의 표와 같다.</p>
-
-
-비교 대상 URL | 결과 | 이유
--- | -- | --
-http://www.example.com/dir/page2.html | 성공 | 프로토콜, 호스트, 포트가 동일
-http://www.example.com/dir2/other.html | 성공 | 프로토콜, 호스트, 포트가 동일
-http://username:password@www.example.com/dir2/other.html | 성공 | 프로토콜, 호스트, 포트가 동일
-http://www.example.com:81/dir/other.html | 실패 | 프로토콜, 호스트가 동일하지만 포트가 다름
-https://www.example.com/dir/other.html | 실패 | 프로토콜이 다름
-http://en.example.com/dir/other.html | 실패 | 호스트가 다름
-http://example.com/dir/other.html | 실패 | 호스트가 다름 (정확한 일치 필요)
-http://v2.www.example.com/dir/other.html | 실패 | 호스트가 다름 (정확한 일치 필요)
-http://www.example.com:80/dir/other.html | 상황에 따라 | 포트 명시적. 브라우저의 구현에 따라 결과가 다를 수 있음.
-
-
+<img src='https://user-images.githubusercontent.com/85938399/203782492-f6135287-2332-4348-9ab6-a49bd8a69ac5.PNG'/>
 </li>
 </ul>
 </li>
