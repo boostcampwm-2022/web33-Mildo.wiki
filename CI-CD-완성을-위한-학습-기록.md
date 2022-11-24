@@ -83,7 +83,7 @@ err: /usr/bin/env: ‘node’: No such file or directory
 - 원인 : pm2를 실행하기 위해서는 node 환경이 필요한데, 배포 서버에서 node가 전역적으로 설치되지 않았었음
 - 해결 : node를 root 디렉토리에서 사용할 수 있게 전역적으로 설치하고 nvm을 사용해서 버전을 16.10.0으로 조정하였음
     - 기타
-    - runner 환경에서 nvm 명령어 사용 안되는 것은 해결을 못함
+    - 실제 클라우드 서버에 접속했을 때는 nvm 명령어를 사용할 수 있었지만, github Actions를 이용하여 nvm 스크립트를 적용했을 때 다음과 같은 오류 발생
         - `err: bash: nvm: command not found`
     - [ubuntu에서 nvm 설치 방법](https://calvinjmkim.tistory.com/22)
 
