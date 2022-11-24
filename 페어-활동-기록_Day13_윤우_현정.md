@@ -26,9 +26,9 @@
 
 ## 인구밀도에 따른 핀 색상 출력
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/058663c3-35da-4a1a-87db-7425cbe57292/Untitled.png)
+![Untitled (2)](https://user-images.githubusercontent.com/85938399/203678571-f58cb88d-e844-4ec3-a719-aad27e635213.png)
+![Untitled (1)](https://user-images.githubusercontent.com/85938399/203678575-c13e0dde-0351-4e9b-a5a4-fa3a5e093fbe.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61e59a28-7733-434c-9f9e-119efc75f6f4/Untitled.png)
 
 # 📖 학습 내용
 
@@ -42,7 +42,7 @@
 
 ## 핀 위치
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b13f1234-61d9-45a5-ba5c-25a752e29990/Untitled.png)
+![Untitled (3)](https://user-images.githubusercontent.com/85938399/203678588-2544f2c2-538d-4fb3-90a2-caf5396b2e08.png)
 
 - 핀의 겹치는 부분이 뒤죽박죽임
 - 위도가 낮은 것으로 정렬한 후 출력하는 방법
@@ -57,19 +57,20 @@ Object.entries(allArea)
       // 위도순으로 오름차순 정렬
       return next[1].latitude - prev[1].latitude;
     })
-    .forEach(([_, value]: [string, CoordinatesTypes]) => {
+    .forEach(([
+_, value]: [string, CoordinatesTypes]) => {
 			...
 }
 ```
+![Untitled (4)](https://user-images.githubusercontent.com/85938399/203678611-e1ce1d15-9436-4dda-9207-8dfc0de9bf40.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84ceb1f4-8452-4e7d-a38f-48dcbf5b2d66/Untitled.png)
 
 ## Naver Map API 마커 클릭 이벤트
 
 1. 이벤트 위임을 이용해서 구현
     - 마커 확대 기능을 구현하기 힘듦
         - 확대된 것을 다시 되돌려야 하기 때문
-    - 지도에 하나의 이벤트만 등록하여 [[메모리 누수를 방지](https://ui.toast.com/weekly-pick/ko_20160826)](https://ui.toast.com/weekly-pick/ko_20160826)할 수 있음
+    - 지도에 하나의 이벤트만 등록하여 [메모리 누수를 방지](https://ui.toast.com/weekly-pick/ko_20160826)할 수 있음
 2. Naver Map API가 준 이벤트리스너 메서드를 이용
     - 마커 확대 기능을 구현하기 비교적 수월함
     - 각 지역마다 마커를 생성하여 이벤트를 생성하기 때문에 비교적 메모리 사용이 많음
