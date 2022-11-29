@@ -28,11 +28,9 @@
 
 ## marquee, keyframes
 
-- marquee 관련 문서
+- [marquee 관련 문서](https://www.ching-wang.io/posts/how-to-make-a-simple-marquee-in-react/)
     
-    [[How to Make a Simple Marquee in React](https://www.ching-wang.io/posts/how-to-make-a-simple-marquee-in-react/)](https://www.ching-wang.io/posts/how-to-make-a-simple-marquee-in-react/)
-    
-- styled-component에서 keyframes 적용 : [[https://medium.com/@shlee1353/리액트-styled-components-애니메이션-구현-fbbb8aa9e722](https://medium.com/@shlee1353/%EB%A6%AC%EC%95%A1%ED%8A%B8-styled-components-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EA%B5%AC%ED%98%84-fbbb8aa9e722)](https://medium.com/@shlee1353/%EB%A6%AC%EC%95%A1%ED%8A%B8-styled-components-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EA%B5%AC%ED%98%84-fbbb8aa9e722)
+- [styled-component에서 keyframes 적용](https://medium.com/@shlee1353/%EB%A6%AC%EC%95%A1%ED%8A%B8-styled-components-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EA%B5%AC%ED%98%84-fbbb8aa9e722)
 
 # 🩺 의사결정
 
@@ -190,4 +188,4 @@ MainPage
 
 ## 참고 사이트
 
-- [[네이버 지도 API 공식 문서](https://navermaps.github.io/maps.js.ncp/docs/naver.maps.Event.html)](https://navermaps.github.io/maps.js.ncp/docs/naver.maps.Event.html)
+- [네이버 지도 API 공식 문서](https://navermaps.github.io/maps.js.ncp/docs/naver.maps.Event.html)
