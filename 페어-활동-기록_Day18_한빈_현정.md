@@ -36,13 +36,13 @@
 
 ## 상세 모달창 닫기
 
-![Day18 - 모달창 닫기.gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0d99052d-0304-42ef-9cf8-ed064866ec70/Day18_-_%EB%AA%A8%EB%8B%AC%EC%B0%BD_%EB%8B%AB%EA%B8%B0.gif)
+![Day18 - 모달창 닫기.gif](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0d99052d-0304-42ef-9cf8-ed064866ec70/Day18_-_%EB%AA%A8%EB%8B%AC%EC%B0%BD_%EB%8B%AB%EA%B8%B0.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221201%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221201T010153Z&X-Amz-Expires=86400&X-Amz-Signature=496b29216df7a3c7ce8e396393b61046e1e0cb62d648b3d080496c0fb0c67688&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Day18%2520-%2520%25EB%25AA%25A8%25EB%258B%25AC%25EC%25B0%25BD%2520%25EB%258B%25AB%25EA%25B8%25B0.gif%22&x-id=GetObject)
 
 - 마커 이외의 부분을 누르거나 다른 마커를 눌렀을 때 모달창이 닫힘
 
 ## 시간대별 그래프
 
-![Day18 - 시간대별 그래프, 캐싱.gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/faee5828-4fd9-4c5f-861f-1e129ed7f0c2/Day18_-_%EC%8B%9C%EA%B0%84%EB%8C%80%EB%B3%84_%EA%B7%B8%EB%9E%98%ED%94%84_%EC%BA%90%EC%8B%B1.gif)
+![Day18 - 시간대별 그래프, 캐싱.gif](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/faee5828-4fd9-4c5f-861f-1e129ed7f0c2/Day18_-_%EC%8B%9C%EA%B0%84%EB%8C%80%EB%B3%84_%EA%B7%B8%EB%9E%98%ED%94%84_%EC%BA%90%EC%8B%B1.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221201%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221201T010204Z&X-Amz-Expires=86400&X-Amz-Signature=dc0a0221804c588fb6eab93d0101c68410d090feef81c521b2a723439777a02b&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Day18%2520-%2520%25EC%258B%259C%25EA%25B0%2584%25EB%258C%2580%25EB%25B3%2584%2520%25EA%25B7%25B8%25EB%259E%2598%25ED%2594%2584%252C%2520%25EC%25BA%2590%25EC%258B%25B1.gif%22&x-id=GetObject)
 
 - 그래프, 로딩 구현
 - 이미 캐싱된 경우 로딩 없이 빠르게 그래프를 보여줌
@@ -58,8 +58,8 @@
 - return 이후에 useEffect로 가기 때문에 렌더링에 관련된 것은 useEffect를 사용하지 않고 return 전에 코드를 작성하는 것이 좋다.
     - 렌더링에 관련된 로직인지 아닌지 파악하는 것이 가장 기본인 것으로 보임
 - 참고 자료
-    - [https://ko.reactjs.org/docs/hooks-reference.html#conditionally-firing-an-effect](https://ko.reactjs.org/docs/hooks-reference.html#conditionally-firing-an-effect)
-    - [[https://seokzin.tistory.com/entry/React-useEffect의-철학과-Lifecycle](https://seokzin.tistory.com/entry/React-useEffect%EC%9D%98-%EC%B2%A0%ED%95%99%EA%B3%BC-Lifecycle)](https://seokzin.tistory.com/entry/React-useEffect%EC%9D%98-%EC%B2%A0%ED%95%99%EA%B3%BC-Lifecycle)
+    - [공식문서](https://ko.reactjs.org/docs/hooks-reference.html#conditionally-firing-an-effect)
+    - [개인 블로그](https://seokzin.tistory.com/entry/React-useEffect%EC%9D%98-%EC%B2%A0%ED%95%99%EA%B3%BC-Lifecycle)
 
 ## typescript에서 함수형 component props 기본 값 설정
 
@@ -98,9 +98,9 @@ const setCount = useUpdateAtom(countAtom);
 
 ## ApexCharts 사용법
 
-- [[공식 문서](https://apexcharts.com/)](https://apexcharts.com/)
-- [[옵션들](https://apexcharts.com/docs/options/#)](https://apexcharts.com/docs/options/#)
-- [[우리가 사용한 막대 그래프 예시](https://apexcharts.com/javascript-chart-demos/bar-charts/grouped/)](https://apexcharts.com/javascript-chart-demos/bar-charts/grouped/)
+- [공식 문서](https://apexcharts.com/)
+- [옵션들](https://apexcharts.com/docs/options/#)
+- [우리가 사용한 막대 그래프 예시](https://apexcharts.com/javascript-chart-demos/bar-charts/grouped/)
 
 # 🩺 의사결정
 
@@ -172,7 +172,7 @@ const setCount = useUpdateAtom(countAtom);
 
 ## apexcharts Cannot find module 에러
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/28538aa7-a899-431a-a668-9986804e9939/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/28538aa7-a899-431a-a668-9986804e9939/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221201%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221201T010131Z&X-Amz-Expires=86400&X-Amz-Signature=44171b9cad3e20fb40136fce7269fedad8f43f44b31442f9045dc60ced48216b&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Untitled.png%22&x-id=GetObject)
 
 - 개발 모드로 설치하여 해결(`yarn add -D react-apexcharts apexcharts`)
     - 그러나 개발 모드로 설치하고 package.json에서 일반 의존성으로 옮길 경우 다른 사람의 yarn.lock이 달라질 수 있음
