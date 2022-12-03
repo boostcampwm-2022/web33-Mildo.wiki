@@ -1,6 +1,6 @@
 ## 🎤 소개
 - [👨‍👨‍👧‍👦 팀소개](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A8%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80%EC%86%8C%EA%B0%9C)
-- [👾 프로젝트소개](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%BE-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [👾 기획서](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%BE-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## ⛳️ 그라운드룰 및 컨벤션
 - [💻 업무방식](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%92%BB--%EC%97%85%EB%AC%B4-%EB%B0%A9%EC%8B%9D)
