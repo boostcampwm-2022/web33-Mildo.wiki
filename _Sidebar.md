@@ -1,6 +1,7 @@
 ## 🎤 소개
 - [👨‍👨‍👧‍👦 팀소개](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A8%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80%EC%86%8C%EA%B0%9C)
 - [👾 기획서](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%91%BE-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [💡 프로젝트 소개](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
 ## ⛳️ 그라운드룰 및 컨벤션
 - [💻 업무방식](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%F0%9F%92%BB--%EC%97%85%EB%AC%B4-%EB%B0%A9%EC%8B%9D)
@@ -14,13 +15,11 @@
 - [리액트](https://github.com/boostcampwm-2022/web33-Mildo/wiki/React)
 - [Git / Github](https://github.com/boostcampwm-2022/web33-Mildo/wiki/Git-&-GitHub)
 
-
 ## ⏰ 데일리 스크럼
 - [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_2%EC%A3%BC%EC%B0%A8)
 - [3주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_3%EC%A3%BC%EC%B0%A8)
 - [4주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_4%EC%A3%BC%EC%B0%A8)
-
 
 ## 🍕 회의록
 - [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_1%EC%A3%BC%EC%B0%A8)
