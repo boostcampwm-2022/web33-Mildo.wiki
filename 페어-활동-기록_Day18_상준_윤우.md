@@ -111,7 +111,7 @@ h2 단락으로 나눕니다.
 - modal보다 filter의 z-index를 낮게 설정했음에도 불구하고, filter의 z-index가 modal보다 높아져서, modal을 filter가 가리는 현상 발생
 - 원인: modal 컴포넌트 내부에 filter 컴포넌트가 들어있었음 → filter는 modal 컴포넌트에 추가적으로 z-index를 더하게 됨
 
-![스크린샷 2022-11-30 오후 8.42.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0adb2ce3-0ebd-4bf9-a985-565436029712/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-11-30_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_8.42.19.png)
+![스크린샷 2022-11-30 오후 8.42.19.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0adb2ce3-0ebd-4bf9-a985-565436029712/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-11-30_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_8.42.19.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221203%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221203T081430Z&X-Amz-Expires=86400&X-Amz-Signature=50cd4d5a6678f1d7d422f5ef85e1f6c38767694a8af3621f4a955a79ae49441c&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA%25202022-11-30%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE%25208.42.19.png%22&x-id=GetObject)
 
 Modal 컴포넌트에 기본적으로 z-index가 설정되었고, 여기에 ModalFilter의 z-index가 추가적으로 설정되어 있었던 상황임. SideBarLayout(modal)의 경우에는 반대로 아무런 z-index도 걸려있지 않은 상황이었음
 
