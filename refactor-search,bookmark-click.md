@@ -21,7 +21,7 @@
 
 - 아래와 같은 주의 메시지가 콘솔에 찍힘
     
-    ![컴포넌트 주의.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/77dcbcd2-1cbb-4e27-9090-44b96e326986/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8_%EC%A3%BC%EC%9D%98.png)
+    ![컴포넌트 주의.PNG](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/77dcbcd2-1cbb-4e27-9090-44b96e326986/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8_%EC%A3%BC%EC%9D%98.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221206%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221206T105813Z&X-Amz-Expires=86400&X-Amz-Signature=7aa19d285874ffcc494687fd8066fe45bb79541e21601f0c33817616c67d093f&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BB%25B4%25ED%258F%25AC%25EB%2584%258C%25ED%258A%25B8%2520%25EC%25A3%25BC%25EC%259D%2598.PNG.png%22&x-id=GetObject)
     
 - 이유는 아래와 같이 컴포넌트 안에 styled-component가 선언되었기 때문이므로, LogoutLink를 MyInfoSideBar 밖으로 빼서 에러 해결
     
