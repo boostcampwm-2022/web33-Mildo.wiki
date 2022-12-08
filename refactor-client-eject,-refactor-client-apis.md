@@ -132,7 +132,7 @@
 
 - CRA와 타입스크립트가 어떻게 동작하는지 궁금해서 뜯어봤다.
     
-    [[관련 링크](https://www.notion.so/CRA-b28e184cfad24cfa8a0ca27f799acc82)](https://www.notion.so/CRA-b28e184cfad24cfa8a0ca27f799acc82)
+    [관련 링크](https://www.notion.so/CRA-b28e184cfad24cfa8a0ca27f799acc82)
     
     - 타입스크립트 컴파일 결과물이 어디에 생성되는가?
     - 타입스크립트 컴파일과 번들링 순서는 어떻게 되는가?
@@ -183,7 +183,7 @@
 
 ## Axios interceptor
 
-[[axios](https://www.notion.so/axios-78dd46edd3dd4cd8995cee6577f5b7f8)](https://www.notion.so/axios-78dd46edd3dd4cd8995cee6577f5b7f8) 
+[axios](https://www.notion.so/axios-78dd46edd3dd4cd8995cee6577f5b7f8)
 
 # 🚧 Trouble Shooting
 
