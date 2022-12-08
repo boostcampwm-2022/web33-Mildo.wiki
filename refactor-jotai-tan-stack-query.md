@@ -54,7 +54,8 @@
 
 ### React-Query란 무엇일까?
 
-- **서버 데이터와 클라이언트 데이터를 ‘분리’**해줄 수 있는 역할을 할 수 있다. 만약에 React-Query를 사용하지 않게 된다면 **서버에서는 이미 패치된 데이터를 사용하고 있는데, 클라이언트에서는 패치되기 이전의 데이터를 사용할 가능성이 존재**한다([[https://kyounghwan01.github.io/blog/React/react-query/basic/#react-query-장점](https://kyounghwan01.github.io/blog/React/react-query/basic/#react-query-%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%B7)](https://kyounghwan01.github.io/blog/React/react-query/basic/#react-query-%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%B7)).
+- **서버 데이터와 클라이언트 데이터를 ‘분리’**해줄 수 있는 역할을 할 수 있다. 만약에 React-Query를 사용하지 않게 된다면 **서버에서는 이미 패치된 데이터를 사용하고 있는데, 클라이언트에서는 패치되기 이전의 데이터를 사용할 가능성이 존재**한다
+[참고 자료](https://kyounghwan01.github.io/blog/React/react-query/basic/#react-query-%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%B7)
 - React-Query를 사용하게 되면 서버 데이터와 클라이언트 데이터를 ‘**분리할 수 있다**’.
 - ‘**캐싱**’이라는 강력한 기능을 사용할 수 있게 된다.
 - get을 한 데이터에 **update를 진행하게 되면 자동으로 다시 get**을 진행할 수 있게 된다. 만약에 데이터가 오래되었다고 판단이 된다면 **get ( invalidateQueries )**를 통해 데이터를 요청하면 된다.
