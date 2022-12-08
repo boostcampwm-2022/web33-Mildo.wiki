@@ -15,13 +15,6 @@
 - [리액트](https://github.com/boostcampwm-2022/web33-Mildo/wiki/React)
 - [Git / Github](https://github.com/boostcampwm-2022/web33-Mildo/wiki/Git-&-GitHub)
 
-## ⏰ 데일리 스크럼
-- [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_1%EC%A3%BC%EC%B0%A8)
-- [2주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_2%EC%A3%BC%EC%B0%A8)
-- [3주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_3%EC%A3%BC%EC%B0%A8)
-- [4주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_4%EC%A3%BC%EC%B0%A8)
-- [5주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC_5%EC%A3%BC%EC%B0%A8)
-
 ## 🍕 회의록
 - [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_1%EC%A3%BC%EC%B0%A8)
 - [2주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_2%EC%A3%BC%EC%B0%A8)
@@ -36,6 +29,7 @@
 - [4주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-4%EC%A3%BC%EC%B0%A8)
 
 ## 🏃‍♂️ 기타
+- [데일리 스크럼](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [주간 스프린트 계획 회의](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 ## 마스터 클래스 / 특강 기록
