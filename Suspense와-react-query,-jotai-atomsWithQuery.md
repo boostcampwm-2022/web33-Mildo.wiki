@@ -440,12 +440,10 @@ setBookmarkAtom(bookmarks.concat(areaName));
     - [https://www.daleseo.com/react-suspense/](https://www.daleseo.com/react-suspense/)
     - [https://flowergeoji.me/react/suspense/](https://flowergeoji.me/react/suspense/)
     - [https://tecoble.techcourse.co.kr/post/2021-07-11-suspense/](https://tecoble.techcourse.co.kr/post/2021-07-11-suspense/)
-    - useQuery 관련 도움 : [https://jbee.io/react/error-declarative-handling-1/](https://jbee.io/react/error-declarative-handling-1/)
-    - 내부 동작 이해(아직 안 읽음) : [[https://velog.io/@xiniha/React-Suspense-알아보기](https://velog.io/@xiniha/React-Suspense-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)](https://velog.io/@xiniha/React-Suspense-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
-    - lazy-loading 관련(아직 안 읽음) : [https://choijying21.tistory.com/63](https://choijying21.tistory.com/63)
+    - [useQuery 관련 도움](https://jbee.io/react/error-declarative-handling-1/)
+    - [내부 동작 이해](https://velog.io/@xiniha/React-Suspense-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+    - [lazy-loading 관련](https://choijying21.tistory.com/63)
 - atomsWithQuery 도움
-    - 공식 문서 : [https://jotai.org/docs/integrations/query](https://jotai.org/docs/integrations/query)
-    - atomsWithQuery 내부 코드 : [https://github.com/jotai-labs/jotai-tanstack-query/blob/main/src/atomsWithQuery.ts](https://github.com/jotai-labs/jotai-tanstack-query/blob/main/src/atomsWithQuery.ts)
+    - [공식 문서](https://jotai.org/docs/integrations/query)
+    - [atomsWithQuery 내부 코드](https://github.com/jotai-labs/jotai-tanstack-query/blob/main/src/atomsWithQuery.ts)
     - [https://codesandbox.io/s/sd9hil?file=/src/App.tsx](https://codesandbox.io/s/sd9hil?file=/src/App.tsx)
-
-[[맨 위로 가기](https://www.notion.so/Suspense-react-query-jotai-atomsWithQuery-d95130463a3f40348e40dcd047b6d78a)](https://www.notion.so/Suspense-react-query-jotai-atomsWithQuery-d95130463a3f40348e40dcd047b6d78a)
