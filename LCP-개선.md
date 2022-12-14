@@ -43,16 +43,16 @@
     
 - `SecondLevelComponent` 가 렌더될 때 네트워크 탭에서 별도의 build 파일을 받아오는 것을 확인할 수 있다.
 
-![캡처.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6bf74450-7685-48bf-b1b6-b3956b3188ad/%EC%BA%A1%EC%B2%98.png)
+![캡처.PNG](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6bf74450-7685-48bf-b1b6-b3956b3188ad/%EC%BA%A1%EC%B2%98.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221214T063415Z&X-Amz-Expires=86400&X-Amz-Signature=6286e8f17012ae7e91637534fd083659d575f8013020988432b884f9e72e2f6c&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BA%25A1%25EC%25B2%2598.PNG.png%22&x-id=GetObject)
 
 - 또한, `lazy`로 코드 스플리팅을 진행한 결과 `Reduce unused JavaScript`의 시간이 5.85초에서 `4.11초`로 **1.74초 감소**하였고, `bundle.js`의 용량이 835.1KiB에서 `465.9KiB`로 **369.2KiB 감소**하였다.
 
-![최종.PNG.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6bf74450-7685-48bf-b1b6-b3956b3188ad/%EC%BA%A1%EC%B2%98.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221214T063415Z&X-Amz-Expires=86400&X-Amz-Signature=6286e8f17012ae7e91637534fd083659d575f8013020988432b884f9e72e2f6c&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BA%25A1%25EC%25B2%2598.PNG.png%22&x-id=GetObject)
+![최종.PNG.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c77f5ac4-e169-455d-931d-5c652717ebda/%EC%B5%9C%EC%A2%85.PNG.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221214T063423Z&X-Amz-Expires=86400&X-Amz-Signature=22d61194fd51d4b40b5837092bcd36803b7a270ec23f540225fbb8e1036ea5ff&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25B5%259C%25EC%25A2%2585.PNG.png%22&x-id=GetObject)
 
 - *~~하지만 처음엔 더 오래 걸렸다.~~*
     - 코드 스플리팅 작업 직후에 스플리팅된 파일을 바로 받아와 오히려 `Reduce unused JavaScript`의 시간이 훨씬 더 오래 걸렸다.
     
-    ![캡처.PNG.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c77f5ac4-e169-455d-931d-5c652717ebda/%EC%B5%9C%EC%A2%85.PNG.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221214T063423Z&X-Amz-Expires=86400&X-Amz-Signature=22d61194fd51d4b40b5837092bcd36803b7a270ec23f540225fbb8e1036ea5ff&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25B5%259C%25EC%25A2%2585.PNG.png%22&x-id=GetObject)
+    ![캡처.PNG.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b2b4d783-637c-4cce-97a9-052f40873d1d/%EC%BA%A1%EC%B2%98.PNG.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221214T063933Z&X-Amz-Expires=86400&X-Amz-Signature=409340013ec74c9a291d68dc90c936c4a513f3b5ea5e8f5e6c4e54c03273afca&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BA%25A1%25EC%25B2%2598.PNG.png%22&x-id=GetObject)
     
     - 이는 우리가 최초 코드에서 `로그인 모달`을 제한 조건 없이 바로 가져왔기 때문이다. 아래와 같이 제한 조건을 설정한 후 성능이 바로 개선되었다.
         
