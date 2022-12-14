@@ -199,15 +199,3 @@ cra-bundle-analyzer로 분석한 bundle.js의 크기 구성
 - 그래도 코드 스플리팅과 `vite`를 통해 처음에 의도했던 바와 같이 `Reduce unused JavaScript`의 시간을 매우 크게 줄였고, 성능 개선에도 유의미한 성과가 있었다.
     
     ![모바일 환경2.PNG](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e3bd37ca-6825-40b8-9b98-a2fc5fea399f/%EB%AA%A8%EB%B0%94%EC%9D%BC_%ED%99%98%EA%B2%BD2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221214%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221214T063800Z&X-Amz-Expires=86400&X-Amz-Signature=36f51199433ec34079e155895ddf40330b0050616a5e347f29e5662304ca9f2d&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EB%25AA%25A8%25EB%25B0%2594%25EC%259D%25BC%2520%25ED%2599%2598%25EA%25B2%25BD2.PNG.png%22&x-id=GetObject)
-    
-
-# 팀원들한테 설명해줘야는거
-
-- 코드 스플리팅한 부분, 안한 부분은 왜 안했는지
-- vite 적용 과정, vite.config.ts, package.json 바꾼거, 추가적으로 설치한 라이브러리, 환경변수 바꾼이유
-    
-    [https://cathalmacdonnacha.com/migrating-from-create-react-app-cra-to-vite](https://cathalmacdonnacha.com/migrating-from-create-react-app-cra-to-vite)
-    
-- Preload Largest Contentful Paint Image 개선 못한 이유
-- defer 대신 async 사용한 이유
-- github actions 손댄거
