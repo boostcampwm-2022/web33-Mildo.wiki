@@ -21,6 +21,7 @@
 - [3주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_3%EC%A3%BC%EC%B0%A8)
 - [4주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_4%EC%A3%BC%EC%B0%A8)
 - [5주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_5%EC%A3%BC%EC%B0%A8)
+- [6주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D_6%EC%A3%BC%EC%B0%A8)
 
 ## 🌈 회고록
 - [1주차](https://github.com/boostcampwm-2022/web33-Mildo/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8)
