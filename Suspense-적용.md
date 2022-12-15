@@ -14,7 +14,7 @@
 
 ## Suspense 적용
 
-[Suspense 구현](https://www.notion.so/Suspense-1c87bcaa31124e5a8cc2731efc8ae502)
+[Suspense 구현](https://mahogany-voyage-519.notion.site/Suspense-b8564cd69d6f49ffbf6c6562380367ff)
 
 # 🎸 기타
 
