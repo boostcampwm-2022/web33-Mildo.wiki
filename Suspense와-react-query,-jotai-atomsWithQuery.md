@@ -150,7 +150,7 @@ const MainPage: React.FC<TestProps> = ({ resource }) => {
 
 ### Suspense 동작 방식
 
-위의 궁금증은 [[이 블로그](https://flowergeoji.me/react/suspense/)](https://flowergeoji.me/react/suspense/)를 보고 해결되었다.
+위의 궁금증은 [이 블로그](https://flowergeoji.me/react/suspense/)를 보고 해결되었다.
 
 1. Suspense의 children이 Promise를 throw하면 Suspense는 fallback 프로퍼티를 렌더링한다.
 2. throw된 Promise가 완료(fulfilled)되면 Suspense는 children을 다시 렌더링한다.
@@ -246,7 +246,7 @@ return (
 
 - `fetch` 함수에서 suspense를 동작하게 하기 위해선 `throw suspender` 또는 `return fulfilledData` 형태를 만들어줘야 했다.
 - `useQuery`에는 이러한 형태를 만들지 않더라도 기본적으로 suspense를 지원하고 있었다.
-- [[이전 코드](https://www.notion.so/Suspense-react-query-jotai-atomsWithQuery-1c87bcaa31124e5a8cc2731efc8ae502)](https://www.notion.so/Suspense-react-query-jotai-atomsWithQuery-1c87bcaa31124e5a8cc2731efc8ae502)에서는 `useEffect`의 의존성을 이용하여 순차적으로 동작할 수 있도록 했는데, 이 과정에서 나온 코드가 상당히 보기 힘들었다.
+- [이전 코드](https://www.notion.so/Suspense-react-query-jotai-atomsWithQuery-1c87bcaa31124e5a8cc2731efc8ae502)에서는 `useEffect`의 의존성을 이용하여 순차적으로 동작할 수 있도록 했는데, 이 과정에서 나온 코드가 상당히 보기 힘들었다.
 - `useEffect`를 통해 비동기 통신하는 로직을 `useQuery`로 변환하여 비동기 과정을 상태 관리와 분리하여 선언적으로 관리할 수 있었다.
 
 ## 4. atomsWithQuery 적용
